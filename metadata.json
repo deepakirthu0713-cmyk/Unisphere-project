@@ -1,0 +1,6 @@
+{
+  "name": "UniSphere Academic Portal",
+  "description": "Comprehensive college academic portal featuring semester grades, exam schedules, attendance tracking, fee ledger, announcements, cloud digital repository, and student-faculty messaging.",
+  "requestFramePermissions": ["notifications"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
